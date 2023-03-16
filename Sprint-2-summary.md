@@ -11,7 +11,7 @@ I finished my tasks and it took me the time I expected, but I lost quite some ti
 ## Hugo
 
 ## Overall Team
-For the most part, we were able to finish the assigned tasks and complete the (basis of the) selected user stories, despite Gaëtan not being able to work much on his core tasks. We managed to implement significant and useful features to the app. 
-The communication and responsiveness of the team were good ,even though some important pull requests (like login) were pending for a long time so we should probably assign specific members as reviewers. 
+For the most part, we were able to finish the assigned tasks and complete the (basis of the) selected user stories, despite Gaëtan not being able to work much on his core tasks. We thus managed to implement significant and useful features to the app. 
+The communication and responsiveness of the team was good, even though some important pull requests (like login) were pending for a long time so we should probably assign specific members as reviewers in the future sprints.
 
 
