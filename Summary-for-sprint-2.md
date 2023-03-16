@@ -1,6 +1,6 @@
 ## Clément
 
-## Critian
+## Cristian
 
 ## Damien (Scrum Master)
 
