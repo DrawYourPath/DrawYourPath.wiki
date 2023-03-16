@@ -1,5 +1,3 @@
-# Summary for sprint 2 
-
 ## Clément
 
 ## Critian
