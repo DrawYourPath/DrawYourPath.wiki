@@ -4,7 +4,9 @@ I finished all my tasks and didn't meet any issue while doing so. However, I bad
 
 ## Damien (Scrum Master)
 I finished my tasks and it took me the time I expected, but I lost quite some time on unexpected issues due to the settings fragment being different. I also have a lot of trouble coding with Android and that reduces my efficiency so I should try to get more "code-oriented" tasks instead of "xml-based" ones to get more familiar with it.
+
 ## Eric
+I finished my task, it took longer than expected. The task was also too big. For the next sprint, I will try to make smaller task and try to improve the expected time.
 
 ## Gaëtan
 
