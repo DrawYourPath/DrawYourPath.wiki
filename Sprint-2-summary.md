@@ -10,6 +10,7 @@ I finished my tasks and it took me the time I expected, but I lost quite some ti
 I finished my task, it took longer than expected. The task was also too big. For the next sprint, I will try to make smaller task and try to improve the expected time.
 
 ## Gaëtan
+I did not finish all my tasks, the configuration of the map has been done and the map is displayed on the fragment, but the marker of the current location does not work, so the next task could not be started. For next sprint, I will implement a working marker setting the current location, and divide the work on the next tasks. Also I severely underestimated the time my tasks take, so this will be improved to next sprints. Also there were external factors making progress slower (Internet conection down for 3 days).
 
 ## Hugo
 I finished all my task and it take me all little bit more time than I m expected. It's hard to expect the correct estimation time at the beginning. For the next sprint, I will try to be more precise in my estimation time. I has some difficulty with the different arguments of the XML files at the beginning of this sprint but I have learned to use them during this past sprint with the different implementation I have made.  
