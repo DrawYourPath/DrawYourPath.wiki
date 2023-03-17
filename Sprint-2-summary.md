@@ -9,6 +9,7 @@ I finished my tasks and it took me the time I expected, but I lost quite some ti
 ## Gaëtan
 
 ## Hugo
+I finished all my task and it take me all little bit more tan I m expected. It's hard to expect the correct estimation time at the beginning. For the next sprint, I will try to be more precise in my time expectation. I has some difficulty with the different arguments of the XML files but I have learned to use them during this past sprint.  
 
 ## Overall Team
 For the most part, we were able to finish the assigned tasks and complete the (basis of the) selected user stories, despite Gaëtan not being able to work much on his core tasks. We thus managed to implement significant and useful features to the app. 
