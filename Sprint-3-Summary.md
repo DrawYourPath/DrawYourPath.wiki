@@ -8,7 +8,7 @@ I finished all my tasks and didn't face any issue. I slightly underestimated one
 
 ## Gaëtan
 ## Hugo
-I finished all my tasks. My time estimation are better on the rebase database and user model tasks. But I have underestimated my third task (add the possibility for the user to add a profile photo). I have corrected a bug given by Christian on the Firebase when we get a user account. My goals for the next sprint is to better approximate the time on each task. 
+I finished all my tasks. My time estimations are better on the rebase database and user model tasks. But I have underestimated my third task (add the possibility for the user to add a profile photo). I have corrected a bug given by Christian on the Firebase when we get a user account. My goals for the next sprint is to better approximate the time on each task. 
 ## Overall Team
 
 
