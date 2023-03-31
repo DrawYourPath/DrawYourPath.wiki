@@ -11,7 +11,7 @@ I finished my bigger tasks but I still need to improve the time estimate of the 
 ## Hugo
 I finished all my tasks. My time estimations are better on the rebase database and user model tasks. But I have underestimated my third task (add the possibility for the user to add a profile photo). I have corrected a bug given by Christian on the Firebase when we get a user account. My goals for the next sprint is to better approximate the time on each task. 
 ## Overall Team
-We were able to complete most of our user stories assigned for the sprint. A few tasks remain but they were mostly secondary tasks.
+We were able to complete the important part of our user stories assigned for the sprint. A few subtasks remain but and will have to be implemented in the next sprint.
 
 The communication and responsiveness of the team was good, pull requests were quickly reviewed and given feedback.
 
