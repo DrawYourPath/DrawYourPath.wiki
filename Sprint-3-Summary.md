@@ -8,6 +8,8 @@ I finished most of my tasks, but I severely underestimated the implementation of
 ## Eric
 I finished my bigger tasks but I still need to improve the time estimate of the tasks, also I tried to go beyound my tasks and was unsuccessful which costed me a lot of time. For the next sprint, I will try to improve the time estimate, split the tasks into smaller tasks and also only focus on what the task is about.
 ## Gaëtan
+I finished one of the tasks, which took twice as long as estimated. The other task could not be done due to the previous task taking too much time. The first task was reviewed and merged, and I reviewed a PR.
+For next sprint I will improve my time estimates, and avoid the previous mistakes to finish my tasks on time.
 ## Hugo
 I finished all my tasks. My time estimations are better on the rebase database and user model tasks. But I have underestimated my third task (add the possibility for the user to add a profile photo). I have corrected a bug given by Christian on the Firebase when we get a user account. My goals for the next sprint is to better approximate the time on each task. 
 ## Overall Team
