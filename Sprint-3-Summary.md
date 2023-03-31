@@ -3,7 +3,7 @@ I finished all my tasks and didn't face any issue. I slightly underestimated one
 ## Cristian
 
 ## Damien 
-
+I finished most of my tasks, but I severely underestimated the implementation of the notifications, so I had no time to "improve" them (which was my last task). It also took me way more time than expected to review a big PR, so I only did one. On the positive side, I'm starting to get a bit more "fluent" with Android. For the next sprint, I will have to be more careful about my time estimations on tasks that are new to me. At the beginning of the sprint, I reorganized a bit the project's files as it was not coherent and was confusing for everyone it seemed.
 ## Eric
 I finished my bigger tasks but I still need to improve the time estimate of the tasks, also I tried to go beyound my tasks and was unsuccessful which costed me a lot of time. For the next sprint, I will try to improve the time estimate, split the tasks into smaller tasks and also only focus on what the task is about.
 ## Gaëtan
