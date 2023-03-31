@@ -1,6 +1,7 @@
 ## Clément (Scrum Master)
 I finished all my tasks and didn't face any issue. I slightly underestimated one of my task, mainly because I'm unfamiliar with Android-related things, but the time estimate was a lot better than previous for the previous sprint. However, I spent more time than I planned reviewing PRs as I reviewed two core PRs that were important for the app on the long term. I think I can plan roughly the same amount of work for the next sprint.
 ## Cristian
+Overall, the sprint went well, I finished awlmost all al my tasks apart from a small one because I underestimated the time the two main ones would take. The time estimates got a bit better than last sprint. However looking in retrospect I realised I should have thought of a better way to divide my tasks. My goal for the next week is to futher improove my time estimates and task division.
 
 ## Damien 
 I finished most of my tasks, but I severely underestimated the implementation of the notifications, so I had no time to "improve" them (which was my last task). It also took me way more time than expected to review a big PR, so I only did one. On the positive side, I'm starting to get a bit more "fluent" with Android. For the next sprint, I will have to be more careful about my time estimations on tasks that are new to me. At the beginning of the sprint, I reorganized a bit the project's files as it was not coherent and was confusing for everyone it seemed.
