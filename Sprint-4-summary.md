@@ -4,6 +4,7 @@ I finished all my tasks but faced a problem on one of them. The first time I imp
 Concerning time estimates, I slightly overestimated one of my task, but ended up putting more time on another task due to the issue mentioned above and ended up with the expected amount of hours at the end.
 
 ## Cristian
+This week went prety smoothly overall. I managed to finish all my tasks and made significant improvments on my task division and time estimations. However, there were a few issues that held me back from finishing them quicker and being more productive. One of them involved testing the searchView, where I am still unable to find a way to type text in it despite trying everything I could find online and asking around the discord server for help. 
 
 
 ## Damien
