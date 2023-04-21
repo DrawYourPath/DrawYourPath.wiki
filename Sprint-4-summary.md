@@ -12,7 +12,7 @@ I completely overestimated the time it takes to work with the database, thus I o
 For nexts sprints I will really have to do better estimations mainly by giving me more time on brand new tasks. Also next sprint's estimations should be better as I will continue working with the database.
 
 ## Eric
-
+I finished most of my tasks but I underestimated storing the user in the cache which took me the majority of my time. I had to learn how to use viewModel and LiveData were I got a bit stuck. Now everything works smoothly and I think that for the next tasks I can make more accurate time estimates on tasks that I know how to do.
 ## Gaëtan
 
 
