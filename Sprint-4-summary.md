@@ -7,7 +7,9 @@ Concerning time estimates, I slightly overestimated one of my task, but ended up
 
 
 ## Damien
+I completely overestimated the time it takes to work with the database, thus I only finished one of my three tasks (even though the second one is well in progress). Having no idea of how the database works made the estimation difficult, and I did not expect that I would have to modify so many parts. Because I lost so much time, I haven't had the time to do much reviewing.
 
+For nexts sprints I will really have to do better estimations mainly by giving me more time on brand new tasks. Also next sprint's estimations should be better as I will continue working with the database.
 
 ## Eric
 
