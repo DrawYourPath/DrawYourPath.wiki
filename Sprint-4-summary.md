@@ -14,8 +14,9 @@ For nexts sprints I will really have to do better estimations mainly by giving m
 
 ## Eric
 I finished most of my tasks but I underestimated storing the user in the cache which took me the majority of my time. I had to learn how to use viewModel and LiveData were I got a bit stuck. Now everything works smoothly and I think that for the next tasks I can make more accurate time estimates on tasks that I know how to do.
-## Gaëtan
 
+## Gaëtan
+I had two tasks that added to 16h, I did not manage to finish my task cleanly so it couldn't be merged in this sprint. Also there were other problems with the API key that are now solved (for other's tasks). For future sprints, I will need to split my tasks into more managable pieces and make better time estimates. I will continue with the Google maps implementation.
 
 ## Hugo (Scrum master)
 I finished all my tasks. My time estimations are better this week on the majority of my task. Create the achievements and the daily goals in the database and the user model take me a little bit more time since I have taking advantage to work on the database to clean the return type of the database method to be uniform(use CompletableFuture<Unit> instead of CompletableFuture<Boolean>) so I have to reformat codes in the test and the user model too. 
