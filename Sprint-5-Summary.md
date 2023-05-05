@@ -6,6 +6,7 @@ This sprint, overall, went pretty good for me. I managed to split my work into s
 
 
 ## Damien
+My estimations were much better this time, I only very slightly overestimated my tasks. This was not a problem as Gaetan was looking for some small tasks, I could delegate him two very simple and small tasks. I lost a bit of time trying to test some parts of the UI  (Toasts) but had to give up as I couldn't find a solution. For the next sprint I will try to spend less time on small issues like this one.
 
 
 ## Eric
