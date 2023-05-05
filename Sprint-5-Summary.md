@@ -8,7 +8,7 @@
 
 
 ## Eric
-
+This sprint, I finished all my tasks (not counting the ones that got replaced), the time estimates were quite right. However, at the middle of the sprint I needed to change some tasks for the drawing on the map feature and also to fix the UserModelCached. I managed to 
 
 ## Gaëtan
 
