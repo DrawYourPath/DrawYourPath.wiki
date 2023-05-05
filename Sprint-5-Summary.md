@@ -1,7 +1,8 @@
 ## Clément
+I started the refactoring with one of my tasks and this refactoring ended up taking a lot more time than what I thought,, because a lot more needed to be done than what I expected. Due to that, I ended up with too much hours and didn't complete one of my tasks. However, I made sure to prioritize the important tasks among the ones I had to do. For the other tasks, my time estimate was accurate. The refactoring was also continued by other member so we did a great job concerning that part.
 
 ## Cristian (Scrum master)
-This spring, overall, went prety good for me. I managed to split my work into small tasks and my time estimates remained as good or better than last spring. I was able to do my work without having to wait for someone else to finish his. As a result I finished all my tasks for the sprint. For next spring I will aim to have a similarly good work division and time estimates and continue on the same spirit.
+This sprint, overall, went pretty good for me. I managed to split my work into small tasks and my time estimates remained as good or better than last spring. I was able to do my work without having to wait for someone else to finish his. As a result I finished all my tasks for the sprint. For next spring I will aim to have a similarly good work division and time estimates and continue on the same spirit.
 
 
 ## Damien
