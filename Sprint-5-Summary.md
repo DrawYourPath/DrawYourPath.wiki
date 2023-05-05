@@ -1,7 +1,7 @@
 ## Clément
 
 ## Cristian (Scrum master)
-This spring, overall, went prety good for me. I manages to split my work into small tasks and my time estimates remained as good or better than last spring. I was able to do my work without having to wait for someone else to finish his. As a result I finished all my tasks for the sprint. For next spring I will aim to have a similarly good work division and time estimates and continue on the same spirit.
+This spring, overall, went prety good for me. I managed to split my work into small tasks and my time estimates remained as good or better than last spring. I was able to do my work without having to wait for someone else to finish his. As a result I finished all my tasks for the sprint. For next spring I will aim to have a similarly good work division and time estimates and continue on the same spirit.
 
 
 ## Damien
