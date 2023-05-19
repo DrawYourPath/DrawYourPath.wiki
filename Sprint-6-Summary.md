@@ -6,7 +6,7 @@ This spring overall went quite well for me. My work division remained good and I
 
 
 ## Damien
-
+The time estimations for this sprint were quite accurate except for one of my task: retrieving the tournaments from the database. This task was more complex than expected. I did not get stuck on any part and found my ML-related tasks to be pretty easy. I have also asked the others to help me on the finishing the tournaments during the last sprint, which is one of the main non-working feature. 
 
 
 ## Eric(Scrum master)
