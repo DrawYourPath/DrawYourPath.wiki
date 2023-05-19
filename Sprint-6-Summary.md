@@ -1,5 +1,5 @@
 ## Clément
-
+In this sprint, I completed all my tasks in the planned time. It shows a better understanding of the tasks I had to do and generally more experience with the Android environment. Due to that, I also managed to test more of my code by learning to use Mockito in the previous sprints. I also contributed to increase coverage of the code base with this knowledge of Mockito.
 
 ## Cristian
 
