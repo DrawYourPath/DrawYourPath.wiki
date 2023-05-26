@@ -3,6 +3,7 @@
 ## Cristian
 
 ## Damien
+I managed to finish all my tasks for this sprint, and for once my estimations were very good, probably because I became more familiar with the database after all this time. Hugo helped me modifying some existing database functions to use LiveData because it was an unexpected modification to make, but overall I managed to do everything on my own. However I could not review any PR, they were reviewed so quickly that everytime I checked they were already commented or merged.
 
 ## Eric
 This sprint, I finished all my tasks. The first task took some time trying to come up with a good UI with the toogle buttons but I managed to finish it in line with my estimate. For the other tasks, it took a little bit more time than excpected but not by too much.
