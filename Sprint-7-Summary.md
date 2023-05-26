@@ -5,6 +5,7 @@
 ## Damien
 
 ## Eric
+This sprint, I finished all my tasks. The first task took some time trying to come up with a good UI with the toogle buttons but I managed to finish it in line with my estimate. For the other tasks, it took a little bit more time than excpected but not by too much.
 
 ## Gaëtan(Scrum master)
 This sprint I finished all my tasks. The first went quite smoothly but the second one took more time than expected as after implementing the functions (my original task) they were not linked to the UI, and given that I had not worked with this kind of interactions (using Livedata) it took some time to learn and debug. The reviews gave great advice on the parts I was unfamiliar with, and the team gave some useful tips on those parts too. Overall the time estimates were decent but can still be improved, and I will continue to learn more as we go.
