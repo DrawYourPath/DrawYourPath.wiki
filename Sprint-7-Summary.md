@@ -10,4 +10,6 @@
 
 ## Hugo
 In this sprint, I have finished all my original tasks (correct the functions to add the conversationId to the profile of a given conversation, modify the chat database functions to return the chatPreviews and messages to return liveData instead of future, add a function in the database to return the friends list as live data such that the friends fragment is automatically updated with the changes of the database and finally create the UI of stats section). In addition of my tasks, I have help  with the live data on the database function of the tournaments and I have helps to link the trophies to the Challenge Fragment. My time estimation was great this week. Refactor the chat database function take me more time than expected because I have also adapted the chat fragment to this new functions. 
+
 ## Overall Team
+This half sprint went well, the communication was effective which is important given that we only had one week for the main tasks. We were able to split tasks in a way that minimizes the dependencies between the issues so there were no problems with people waiting on others. Everyone merged and overall there were many PR that were reviewed quite quickly. For the next half of the sprint we will polish the app, look for bugs and focus on the preparation for the Battle of The Apps.
