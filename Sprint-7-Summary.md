@@ -1,4 +1,5 @@
 ## Clément
+I finished all my tasks within nearly the estimated time. I also fixed a bug caused by the refactoring of someone else's task in my old code. It was reported to me during the extra standup meeting we did, showing a good communication inside the team and the ability of the team to fix issues quickly. 
 
 ## Cristian
 
