@@ -2,6 +2,7 @@
 I finished all my tasks within nearly the estimated time. I also fixed a bug caused by the refactoring of someone else's task in my old code. It was reported to me during the extra standup meeting we did, showing a good communication inside the team and the ability of the team to fix issues quickly. 
 
 ## Cristian
+This sprint went very well for me. I managed to finish my tasks which were to fix a bug and implement a small feature. I finished them in more or less the time predicted. The communication between the team was excellent so I could get all the information that I needed.
 
 ## Damien
 I managed to finish all my tasks for this sprint, and for once my estimations were very good, probably because I became more familiar with the database after all this time. Hugo helped me modifying some existing database functions to use LiveData because it was an unexpected modification to make, but overall I managed to do everything on my own. However I could not review any PR, they were reviewed so quickly that everytime I checked they were already commented or merged.
