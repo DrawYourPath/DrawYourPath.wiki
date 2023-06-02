@@ -18,4 +18,4 @@ In this sprint, I have finished all my original tasks (correct the functions to 
 
 ## Overall Team
 This half sprint went well, the communication was effective which is important given that we only had one week for the main tasks. We were able to split tasks in a way that minimizes the dependencies between the issues so there were no problems with people waiting on others. Everyone merged and overall there were many PR that were reviewed quite quickly. For the next half of the sprint we will polish the app, look for bugs and focus on the preparation for the Battle of The Apps.
-The second week also went well, we organised and recorded the video together then produced it. Then we prepared the presentation for the battle of the apps and performed it as planned. Great teamwork in a heavily loaded week.
+The second week also went well, we organised and recorded the video together then produced it. Then we prepared the presentation for the battle of the apps and everything went as planned during the performance. Great teamwork in a heavily loaded week.
